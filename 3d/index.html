@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3D Dynamic Flow Chart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="scene">
+    <img src="walk.gif" id="walker" class="character" alt="Walking Man">
+    <img src="backward.png" id="standing" class="standing hidden" alt="Standing Man">
+
+    <!-- Offline/Online Buttons (only div, rural, asha) -->
+    <div id="options" class="hidden">
+      <button class="btn" id="offlineBtn">Offline</button>
+      <button class="btn" id="onlineBtn">Online</button>
+    </div>
+
+    <!-- Mild/Severe Buttons (ai, mild, aangan) -->
+    <div id="severityOptions" class="hidden">
+      <button class="btn" id="mildBtn">Mild</button>
+      <button class="btn" id="severeBtn">Severe</button>
+    </div>
+
+    <!-- Next Button -->
+    <button class="btn hidden" id="nextBtn">Next</button>
+
+    <img src="self.png" id="finalGif" alt="Final Animation">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

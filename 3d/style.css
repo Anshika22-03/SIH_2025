@@ -1,0 +1,77 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('road.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  transition: background-image 1s ease-in-out;
+}
+
+.character {
+  position: absolute;
+  bottom: 10%;
+  left: -200px;
+  height: 400px;
+  transition: left 4s linear;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.standing {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 500px;
+  opacity: 1;
+}
+
+#options, #severityOptions {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+  z-index: 10;
+}
+
+.btn {
+  padding: 15px 30px;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+#nextBtn {
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 15;
+  padding: 15px 30px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#finalGif {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 300px;
+  display: none;
+  z-index: 20;
+}
